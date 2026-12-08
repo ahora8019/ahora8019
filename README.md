@@ -14,10 +14,20 @@ I learn by experimenting, writing code, reviewing mistakes, and improving one st
 
 ## About Me
 
-- Exploring backend development and software architecture.
-- Interested in Minecraft clients, plugins, and game systems.
-- Building projects around automation, bots, and AI-assisted workflows.
-- Currently strengthening my foundations in programming and software engineering.
+I'm a self-driven learner with a growing interest in software development and the engineering behind real-world applications. I enjoy taking an idea, breaking it into smaller problems, and exploring how different technologies can work together to bring it to life.
+
+My main areas of interest are:
+
+- **Backend development:** Learning how APIs, databases, server-side logic, and application architecture fit together.
+- **Minecraft development:** Exploring clients, plugins, game systems, and ways to improve the player experience across different platforms.
+- **Automation:** Building ideas around Telegram bots, workflow automation, and tools that make repetitive tasks easier.
+- **AI-assisted development:** Exploring how AI can support research, planning, and development without replacing the fundamentals of software engineering.
+
+I'm currently building my foundations in Python, Java, and TypeScript while improving my understanding of Git, software design, debugging, and problem-solving.
+
+I don't consider myself an expert. I'm still learning, testing ideas, making mistakes, and trying to understand the reasoning behind the code I write. I care more about making steady progress and building things that work than collecting technologies or titles.
+
+I use my projects as a way to learn: each one is an opportunity to practice, document decisions, solve problems, and improve my engineering skills.
 
 ## Technologies
 
