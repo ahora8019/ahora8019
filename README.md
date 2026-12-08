@@ -1,47 +1,63 @@
 <div align="center">
-  <img src="https://stats.maximjsx.com/api?username=ahora8019&title=&description=Ahora&theme=forest&hide_border=false&height=10&include_all_commits=true&border_radius=15" alt="Ahora's GitHub profile banner" />
+  <img src="https://raw.githubusercontent.com/ahora8019/ahora8019/main/header.svg" width="100%" alt="AHORA — Minecraft, Backend, Automation" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ahora8019/ahora8019/main/about.svg" width="100%" alt="About Ahora" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ahora8019/ahora8019/main/skills.svg" width="100%" alt="Currently learning Python, Java and TypeScript" />
 </div>
 
 ---
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Agbalumo&size=50&duration=1000&pause=1000&color=f8f8f8&vCenter=true&repeat=false&width=435&height=80&lines=About+me)](https://github.com/ahora8019)
+## Featured Projects
 
-Hi, I'm Ahora!
+### [YukiClient](https://github.com/ahora8019/YukiClient)
 
-I'm an aspiring software developer interested in building useful software and understanding how things work behind the scenes. I enjoy turning ideas into practical projects, exploring how different systems connect, and learning through hands-on development.
+<p>
+  <img src="https://img.shields.io/badge/Minecraft-Client-3C8527?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft Client" />
+  <img src="https://img.shields.io/badge/Mobile%20%26%20Desktop-Platforms-555555?style=flat-square&logo=devices&logoColor=white" alt="Mobile and Desktop" />
+</p>
 
-My current interests include **Minecraft development, backend development, automation, and AI-powered tools**. I'm still strengthening my foundations in programming and software engineering, and I try to apply what I learn in real projects.
+An evolving Minecraft client ecosystem focused on Android and desktop, bringing together launcher functionality, gameplay features, and native performance.
 
-Some of the projects I'm working on:
+### [RoninTrBot](https://github.com/ahora8019/RoninTrBot)
 
-- **[YukiClient](https://github.com/ahora8019/YukiClient)** — an evolving Minecraft client ecosystem for Android and desktop.
-- **[RoninTrBot](https://github.com/ahora8019/RoninTrBot)** — a Telegram-based trading assistant focused on market data and paper-trading workflows.
-- **[KageCatch](https://github.com/ahora8019/KageCatch)** — a Telegram-first character recognition and review system.
-- **[SakuraPanel](https://github.com/ahora8019/SakuraPanel)** — a Cloudflare-native configuration and subscription management platform.
+<p>
+  <img src="https://img.shields.io/badge/Python-Project-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Project" />
+  <img src="https://img.shields.io/badge/Telegram-Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
+  <img src="https://img.shields.io/badge/Paper%20Trading-Development-777777?style=flat-square&logo=github&logoColor=white" alt="Paper Trading Development" />
+</p>
 
-I’m currently learning **Python, Java, and TypeScript**, while getting more comfortable with Git, GitHub, Cloudflare, backend concepts, and software architecture.
+A Telegram-based trading assistant focused on market-data workflows, validation, and paper trading. Live order execution is disabled.
 
-I believe the best way to learn software development is to build things, make mistakes, understand them, and keep improving.
+### [KageCatch](https://github.com/ahora8019/KageCatch)
+
+<p>
+  <img src="https://img.shields.io/badge/Telegram-Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
+  <img src="https://img.shields.io/badge/Character-Recognition-7057FF?style=flat-square&logo=opencv&logoColor=white" alt="Character Recognition" />
+  <img src="https://img.shields.io/badge/Cloudflare-Platform-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Platform" />
+</p>
+
+A Telegram-first character recognition and manual-review system, designed around a Cloudflare control plane and Python execution core.
+
+### [SakuraPanel](https://github.com/ahora8019/SakuraPanel)
+
+<p>
+  <img src="https://img.shields.io/badge/Cloudflare-Native-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Native" />
+  <img src="https://img.shields.io/badge/Configuration-Management-555555?style=flat-square&logo=codefactor&logoColor=white" alt="Configuration Management" />
+  <img src="https://img.shields.io/badge/Platform-Development-777777?style=flat-square&logo=github&logoColor=white" alt="Platform Development" />
+</p>
+
+A Cloudflare-native configuration and subscription management platform, currently in active development.
 
 ---
-
-## Areas I'm exploring
-
-<p>
-  <img src="https://img.shields.io/badge/Backend%20Development-24292e?style=flat-square&logo=fastapi&logoColor=white" alt="Backend Development" />
-  <img src="https://img.shields.io/badge/Minecraft%20Development-3C8527?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft Development" />
-  <img src="https://img.shields.io/badge/Automation-5865F2?style=flat-square&logo=githubactions&logoColor=white" alt="Automation" />
-  <img src="https://img.shields.io/badge/AI%20Projects-412991?style=flat-square&logo=openai&logoColor=white" alt="AI Projects" />
-  <img src="https://img.shields.io/badge/Software%20Architecture-444444?style=flat-square&logo=diagramsdotnet&logoColor=white" alt="Software Architecture" />
-</p>
-
-## Currently learning
-
-<p>
-  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Learning Python" />
-  <img src="https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Learning Java" />
-  <img src="https://img.shields.io/badge/TypeScript-Learning-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Learning TypeScript" />
-</p>
 
 ## Tools I work with
 
@@ -50,8 +66,6 @@ I believe the best way to learn software development is to build things, make mi
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 </p>
-
----
 
 <p align="center">
   <strong>Learning by building. Improving one commit at a time.</strong>
