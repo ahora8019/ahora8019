@@ -1,21 +1,43 @@
-# Who am I?
+# Hey, I'm Ahora 👋
 
-Hey, I'm Ahora.
+<p align="left">
+  <strong>Aspiring Software Developer</strong> · Minecraft Development · Automation
+</p>
 
-I'm interested in software development, especially backend systems, automation, and Minecraft-related projects. I like taking an idea, trying things out, and gradually turning it into something that actually works.
+I'm interested in building software, understanding how systems work behind the scenes, and turning ideas into projects that people can actually use.
 
-## What I'm learning
-- Python
-- Java
-- TypeScript
-- Git and GitHub
+I learn by experimenting, writing code, making mistakes, and improving with every project.
+
+---
+
+## About Me
+
+- 💻 Exploring backend development and software architecture.
+- 🎮 Interested in Minecraft clients, plugins, and game systems.
+- ⚙️ Curious about automation and AI-powered tools.
+- 🌱 Currently building my foundations in software development.
+- 🎯 Working toward becoming a skilled software engineer.
+
+## Technologies I'm Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,ts,git,github" alt="Python, Java, TypeScript, Git and GitHub" />
+</p>
 
 ## Projects
-- **Yuki** — a Minecraft client project.
-- **RoninTrBot** — a trading automation project.
-- **KageCatch** — a character recognition service.
+
+| Project | Description |
+| --- | --- |
+| **Yuki** | A Minecraft client ecosystem project, with a focus on mobile and PC. |
+| **RoninTrBot** | A project exploring trading automation. |
+| **KageCatch** | A character recognition service. |
 
 ## Interests
-Backend development, Minecraft plugins, automation, and software engineering.
 
-I'm still learning, building, and improving as I go.
+Backend Development · Minecraft Development · Automation · AI · Software Engineering
+
+---
+
+<p align="center">
+  <em>Learning by building. Improving one commit at a time.</em>
+</p>
