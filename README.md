@@ -59,21 +59,6 @@ A Cloudflare-native configuration and subscription management platform, currentl
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahora8019&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahora8019&theme=radical&hide_border=true&layout=compact" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahora8019&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
 ## Tools I work with
 
 <p>
